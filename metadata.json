@@ -1,0 +1,6 @@
+{
+  "name": "Euro Africa - Export & Logistics",
+  "description": "Official portal for Euro Africa Export & Logistics company specializing in Egyptian mineral export, ceramics, marble, freight forwarding, and global supply chain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
